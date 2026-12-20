@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="./animation.gif" width="500" alt="My Animation">
+
+![My Animation](./animation.gif)
+
 </p>
 # 👋 Hey, I'm Abdu!
 

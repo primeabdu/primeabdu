@@ -1,6 +1,6 @@
-<div align="center">
-  <img src="animation.gif" width="500">
-</div>
+<p align="center">
+  <img src="./animation.gif" width="500" alt="My Animation">
+</p>
 # 👋 Hey, I'm Abdu!
 
 🚀 Passionate Developer & Technology Enthusiast

@@ -1,6 +1,6 @@
 <p align="center">
 
-![My Animation](./animation.gif)
+![My Animation](./freecompress-Manga Jjk GIF.gif)
 
 </p>
 # 👋 Hey, I'm Abdu!

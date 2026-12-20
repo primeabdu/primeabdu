@@ -1,8 +1,6 @@
-<p align="center">
-
-![My Animation](./freecompress-Manga Jjk GIF.gif)
-
-</p>
+<div align="center">
+  <img src="animation.gif" width="500">
+</div>
 # 👋 Hey, I'm Abdu!
 
 🚀 Passionate Developer & Technology Enthusiast
